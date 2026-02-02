@@ -357,7 +357,7 @@ export function startGatewayConfigReloader(opts: {
 
   const watcher = chokidar.watch(opts.watchPath, {
     ignoreInitial: true,
-    awaitWriteFinish: { stabilityThreshold: 200, pollInterval: 50 },
+    awaitWriteFinish: { stabilityThreshold: 200, pollInterval: 1000 },
     usePolling: Boolean(process.env.VITEST),
   });
 

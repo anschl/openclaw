@@ -301,7 +301,7 @@ export async function createCanvasHostHandler(
   const watcher = liveReload
     ? chokidar.watch(rootReal, {
         ignoreInitial: true,
-        awaitWriteFinish: { stabilityThreshold: 75, pollInterval: 10 },
+        awaitWriteFinish: { stabilityThreshold: 75, pollInterval: 100 },
         usePolling: opts.allowInTests === true,
         ignored: [
           /(^|[\\/])\../, // dotfiles

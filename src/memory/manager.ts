@@ -869,7 +869,7 @@ export class MemoryIndexManager {
       ignoreInitial: true,
       awaitWriteFinish: {
         stabilityThreshold: this.settings.sync.watchDebounceMs,
-        pollInterval: 100,
+        pollInterval: 1000,
       },
     });
     const markDirty = () => {
